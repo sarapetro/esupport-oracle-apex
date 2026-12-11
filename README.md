@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/portfolio-banner.svg" alt="eSupport — Oracle Database and APEX" width="100%">
+<img src="assets/esupport-banner-v2.svg" alt="eSupport — Oracle Database and APEX" width="100%">
 
 **From service tickets to structured information.**
 
@@ -148,7 +148,7 @@ Then import `apex/f13584.sql` through Oracle APEX App Builder and associate the 
 ```text
 esupport-oracle-apex/
 ├── assets/
-│   └── portfolio-banner.svg
+│   └── esupport-banner-v2.svg
 ├── sql/
 │   ├── 01_tables.sql
 │   ├── 02_sequences.sql
